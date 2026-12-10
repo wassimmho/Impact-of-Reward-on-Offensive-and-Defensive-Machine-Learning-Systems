@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.pth
+*.csv
+*.parquet
+*.jsonl
+data/raw/*
+data/processed/*
+checkpoints/defenders/*
+checkpoints/attackers/*
+trajectories/*
+!.gitkeep

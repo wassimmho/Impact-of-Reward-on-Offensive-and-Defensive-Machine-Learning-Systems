@@ -1,0 +1,12 @@
+seed_list: [42, 43, 44, 45, 46]
+split_ratios:
+  def_train: 0.40
+  att_train: 0.30
+  hard_pool: 0.15
+  test_final: 0.15
+defender:
+  hidden_dims: [256, 128, 64]
+  dropout: 0.2
+  lr: 0.001
+  batch_size: 512
+  epochs: 30
